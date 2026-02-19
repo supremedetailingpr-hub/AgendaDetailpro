@@ -1,0 +1,8 @@
+
+{
+  "name": "DetailPro SaaS",
+  "description": "Professional field service management for detailing and cleaning businesses with quoting, invoicing, and scheduling.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
